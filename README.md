@@ -1,0 +1,1 @@
+# Adaptive-EMA-Trend-Strategy
