@@ -1,8 +1,3 @@
-# Adaptive-EMA-Trend-Strategy
-Got it. Here's the rewritten README:
-
----
-
 # Adaptive EMA Trend Strategy
 
 **Bitget AI Hackathon S1 — Studio Native Submission**
@@ -128,7 +123,7 @@ The future of agentic trading is systems that self-tune based on detected regime
 
 - GetAgent Studio: https://getagent.studio/strategy/9be13fca-2155-4fc2-b5bd-295cdbe8b985
 - GitHub: https://github.com/codercrusher12/Adaptive-EMA-Trend-Strategy
-- Paper trading log: *(paste CSV link)*
+- Paper trading log: https://github.com/codercrusher12/Adaptive-EMA-Trend-Strategy/blob/main/trading_log.csv
 - Project post: https://x.com/i/status/2069419375342276972
 - Campaign repost: https://x.com/i/status/2068604107980411286
 
